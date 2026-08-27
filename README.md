@@ -166,7 +166,22 @@ Private Subnet → Local VPC Communication Only
 | Private route table configured with local route only | Completed |
 
 ---
+## Future Improvements
 
+Today is the final deadline for submitting this project in order to qualify for the AWS exam voucher. I was prepared to improve the project further by adding additional AWS components, including:
+
+- EC2 instances in public and private subnets
+- NAT Gateway for outbound internet access from private subnets
+- Application Load Balancer
+- Auto Scaling Group
+- RDS database in private subnets
+- Security Groups
+- Network ACLs
+- CloudWatch monitoring
+
+However, because of the submission deadline, I focused on completing the required VPC architecture for Requirement 1 first.
+
+The current project satisfies Requirement 1 by including a VPC, two public subnets, two private subnets, an Internet Gateway, and route table configuration.
 ## Conclusion
 
 This architecture provides a basic AWS VPC network design for a web application. It separates public and private resources across two Availability Zones, which improves security and availability.
